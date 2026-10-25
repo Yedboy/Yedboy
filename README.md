@@ -1,4 +1,7 @@
-haii, it's me :3 i'm interested in technology, C++, HTML, and whatever stuff. i'm currently developing my website and cmd7, 1.1 is expected to come soon today or something
+haii, it's me :3 i'm interested in technology, C++, HTML, and whatever stuff. i'm currently developing my website and cmd7 uyhhhhh
+
+plans:
+fix sound drivers on cmd7 v1.8 to v2.0, maybe
 
 pronouns are he/him obviously
 
