@@ -6,7 +6,9 @@ fix sound drivers on cmd7 v1.8 to v2.0, maybe
 pronouns are he/him obviously
 
 
-to reach me, contact xxyedboy97xx@outlook.com
+to reach me, contact dariuszpalefire@gmail.com 
+
+alternate dystopian email provider one is xxyedboy97xx@outlook.com
 
 <!---
 Yedboy/Yedboy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
