@@ -1,7 +1,8 @@
 haii, it's me :3 i'm interested in technology, C++, HTML, and whatever stuff. i'm currently developing my website and cmd7 uyhhhhh
 
 plans:
-fix sound drivers on cmd7 v1.8 to v2.0, maybe
+fixing the sound drivers in cmd7 v1.3 (yay)
+inspecting the no sound problem earlier than planned :p
 
 pronouns are he/him obviously
 
